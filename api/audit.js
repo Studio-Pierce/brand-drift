@@ -37,7 +37,7 @@ Dimension scores must sum exactly to total_score. All max scores are 20. Total m
         'anthropic-version': '2023-06-01'
       },
       body: JSON.stringify({
-        model: 'claude-sonnet-4-5',
+        model: 'claude-sonnet-5-5',
         max_tokens: 1200,
         system: SYSTEM_PROMPT,
         messages: [{ role: 'user', content: `Run a full brand audit on: ${brand}` }]
